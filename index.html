@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Patient Care Board Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="gameContainer">
+
+  <h1>Patient Care Board Game</h1>
+
+  <div id="controls">
+    Players:
+    <select id="playerCount">
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4" selected>4</option>
+    </select>
+
+    <button onclick="startGame()">Start Game</button>
+    <button onclick="rollDice()" id="rollBtn" disabled>Roll Dice</button>
+
+    <span id="statusText">Not started</span>
+  </div>
+
+  <div id="board"></div>
+
+  <div id="questionBox" class="hidden">
+    <h3 id="questionText"></h3>
+    <div id="options"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+</body>
+</html>
+
+
+

@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("hospital.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+#gameContainer {
+  background: rgba(255,255,255,0.95);
+  width: fit-content;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+h1 {
+  text-align: center;
+}
+
+#controls {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(5, 70px);
+  gap: 10px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.tile {
+  width: 70px;
+  height: 70px;
+  background: #cfe9ff;
+  border-radius: 12px;
+  position: relative;
+  font-size: 12px;
+  text-align: center;
+  line-height: 70px;
+  font-weight: bold;
+  overflow: visible;
+}
+
+.start {
+  background: #6ee7a8;
+}
+
+.finish {
+  background: #ffd166;
+}
+
+.token {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  font-size: 16px;
+  background: transparent;
+}
+.token .label {
+  position: absolute;
+  bottom: -10px;
+  font-size: 8px;
+  background: rgba(0,0,0,0.7);
+  color: white;
+  padding: 1px 3px;
+  border-radius: 4px;
+  line-height: 1;
+}
+
+
+
+
+
+.hidden {
+  display: none;
+}
+
+#questionBox {
+  margin-top: 20px;
+  text-align: center;
+}
+
+#options button {
+  display: block;
+  margin: 8px auto;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+
+
+
